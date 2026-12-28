@@ -1,0 +1,24 @@
+@font-face{font-family:'Instrument Sans';src:url(fontes/instrument-sans-latin-wdth-normal.woff2) format('woff2');font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#f2f3ef;color:#0d0f0d;font:17px/1.65 'Instrument Sans',system-ui,sans-serif}
+a{color:#3a4a39;text-underline-offset:3px}
+:focus-visible{outline:3px solid #0d0f0d;outline-offset:3px;border-radius:4px}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pular{position:absolute;left:16px;top:-120px;background:#fff;color:#0d0f0d;border:2px solid;border-radius:999px;padding:12px 20px;z-index:9}
+.pular:focus{top:16px}
+header,footer{background:#1c241c;color:#fbfbfa;margin:12px;border-radius:28px;padding:18px 28px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+header a,footer a{color:#fbfbfa;display:inline-flex;align-items:center;min-height:44px}
+header a:focus-visible,footer a:focus-visible{outline-color:#fbfbfa}
+.marca{gap:12px;font-weight:700;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:56px 24px 72px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.08;letter-spacing:-.03em;margin:0 0 10px}
+h2{font-size:24px;line-height:1.25;letter-spacing:-.015em;margin:44px 0 10px}
+.data{color:#4a4f4a;margin:0 0 28px}
+li{margin:6px 0}ul{padding-left:22px}
+.tabela{overflow-x:auto;position:relative}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #c9cec6}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.falta{background:#ffe08a;color:#0d0f0d;padding:1px 6px;border-radius:4px;font-weight:700}
