@@ -159,6 +159,8 @@ a{color:inherit}
 .reel figcaption{position:absolute;left:12px;bottom:12px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:var(--off);color:var(--preto)}
 .som{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(13,15,13,.55);color:var(--off);display:grid;place-items:center;cursor:pointer}
 @media (hover:hover){.som:hover{background:var(--verde)}}
+.audio{top:64px}.ig-card .audio{top:auto;bottom:14px}.ig-card:not([data-pos="0"]) .audio{display:none}
+.audio .on{display:none}.audio[aria-pressed="true"]{background:var(--verde)}.audio[aria-pressed="true"] .on{display:block}.audio[aria-pressed="true"] .off{display:none}
 .som .toca{display:none}.som.parou .toca{display:block}.som.parou .pausa{display:none}
 .centro{text-align:center;margin-top:48px}
 
@@ -686,23 +688,27 @@ html.parado .hero-foto img,html.parado .giro svg,html.parado .lado-agua{animatio
 
     <div class="trilho" id="trilho">
       <figure class="reel">
-        <video aria-label="Vídeo sem som: Lend corta e finaliza um cabelo cacheado com degradê" src="video%2001.mp4#t=0.5" poster="imagens-site/capas/video01.webp" muted loop playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: Lend corta e finaliza um cabelo cacheado com degradê" src="video%2001.mp4#t=0.5" poster="imagens-site/capas/video01.webp" muted loop playsinline preload="metadata"></video>
         <button class="som" type="button" aria-label="Pausar o vídeo"><svg class="pausa" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg class="toca" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <figcaption>Corte com textura</figcaption>
       </figure>
       <figure class="reel">
-        <video aria-label="Vídeo sem som: corte na tesoura em cabelo cacheado, com acabamento na navalha" src="video%205.mp4#t=0.5" poster="imagens-site/capas/video5.webp" muted loop playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: corte na tesoura em cabelo cacheado, com acabamento na navalha" src="video%205.mp4#t=0.5" poster="imagens-site/capas/video5.webp" muted loop playsinline preload="metadata"></video>
         <button class="som" type="button" aria-label="Pausar o vídeo"><svg class="pausa" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg class="toca" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <figcaption>Tesoura nos cachos</figcaption>
       </figure>
       <figure class="reel">
-        <video aria-label="Vídeo sem som: barba e bigode aparados na navalha e na tesoura" src="video%203.mp4#t=0.5" poster="imagens-site/capas/video3.webp" muted loop playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: barba e bigode aparados na navalha e na tesoura" src="video%203.mp4#t=0.5" poster="imagens-site/capas/video3.webp" muted loop playsinline preload="metadata"></video>
         <button class="som" type="button" aria-label="Pausar o vídeo"><svg class="pausa" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg class="toca" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <figcaption>Barba na navalha</figcaption>
       </figure>
       <figure class="reel">
-        <video aria-label="Vídeo sem som: degradê com desenho na nuca, visto de costas" src="video%204.mp4#t=0.5" poster="imagens-site/capas/video4.webp" muted loop playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: degradê com desenho na nuca, visto de costas" src="video%204.mp4#t=0.5" poster="imagens-site/capas/video4.webp" muted loop playsinline preload="metadata"></video>
         <button class="som" type="button" aria-label="Pausar o vídeo"><svg class="pausa" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg class="toca" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <figcaption>Degradê</figcaption>
       </figure>
     </div>
@@ -921,18 +927,21 @@ html.parado .hero-foto img,html.parado .giro svg,html.parado .lado-agua{animatio
     </div>
     <div class="palco" id="palco" role="group" aria-roledescription="carrossel" aria-label="Vídeos do Instagram">
       <div class="ig-card" data-i="0" data-pos="0">
-        <video aria-label="Vídeo sem som, com legendas na imagem: Lend fala de três erros na hora de escolher o corte" src="video%20insta%201.mp4#t=0.1" poster="imagens-site/capas/videoinsta1.webp" muted playsinline preload="metadata"></video>
+        <video aria-label="Vídeo, com legendas na imagem: Lend fala de três erros na hora de escolher o corte" src="video%20insta%201.mp4#t=0.1" poster="imagens-site/capas/videoinsta1.webp" muted playsinline preload="metadata"></video>
         <div class="progresso"><i></i></div>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <div class="ig-barra"><img loading="lazy" width="360" height="469" src="imagens-site/logo.webp" alt="">lend.future</div>
       </div>
       <div class="ig-card" data-i="1" data-pos="1">
-        <video aria-label="Vídeo sem som: do volante para clientes com luzes e cabelo platinado de fim de ano" src="video%20insta%202.mp4#t=0.1" poster="imagens-site/capas/videoinsta2.webp" muted playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: do volante para clientes com luzes e cabelo platinado de fim de ano" src="video%20insta%202.mp4#t=0.1" poster="imagens-site/capas/videoinsta2.webp" muted playsinline preload="metadata"></video>
         <div class="progresso"><i></i></div>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <div class="ig-barra"><img loading="lazy" width="360" height="469" src="imagens-site/logo.webp" alt="">lend.future</div>
       </div>
       <div class="ig-card" data-i="2" data-pos="-1">
-        <video aria-label="Vídeo sem som: bastidores de atendimentos na barbearia" src="video%20insta%203.mp4#t=0.1" poster="imagens-site/capas/videoinsta3.webp" muted playsinline preload="metadata"></video>
+        <video aria-label="Vídeo: bastidores de atendimentos na barbearia" src="video%20insta%203.mp4#t=0.1" poster="imagens-site/capas/videoinsta3.webp" muted playsinline preload="metadata"></video>
         <div class="progresso"><i></i></div>
+        <button class="som audio" type="button" aria-pressed="false" aria-label="Ligar o som do vídeo"><svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         <div class="ig-barra"><img loading="lazy" width="360" height="469" src="imagens-site/logo.webp" alt="">lend.future</div>
       </div>
     </div>
@@ -1135,12 +1144,22 @@ html.parado .hero-foto img,html.parado .giro svg,html.parado .lado-agua{animatio
     if(!aberto) st.classList.add('fechado');
   }catch(e){ st.remove(); }
 
+  // Som: começa desligado e só um vídeo toca com som por vez
+  function som(v,ligar){
+    document.querySelectorAll('.audio').forEach(function(b){
+      var o=b.parentNode.querySelector('video'), on=ligar && o===v; o.muted=!on;
+      b.setAttribute('aria-pressed',on); b.setAttribute('aria-label',on?'Desligar o som do vídeo':'Ligar o som do vídeo');
+    });
+    return ligar;
+  }
+
   // Vídeos dos cortes: tocam quando aparecem na tela, com botão de pausar
   document.querySelectorAll('.reel').forEach(function(r){
-    var v=r.querySelector('video'), b=r.querySelector('.som'), visto=false, quer=null; // quer: escolha da pessoa neste vídeo
+    var v=r.querySelector('video'), b=r.querySelector('.som:not(.audio)'), visto=false, quer=null; // quer: escolha da pessoa neste vídeo
     function ajusta(){ var ir=visto && (quer===null ? !parado : quer); if(ir) toca(v); else v.pause();
       var on=quer===null ? !parado : quer; b.classList.toggle('parou',!on); b.setAttribute('aria-label',on?'Pausar o vídeo':'Reproduzir o vídeo'); }
     b.addEventListener('click',function(){ quer=!(quer===null ? !parado : quer); visto=true; ajusta(); });
+    r.querySelector('.audio').addEventListener('click',function(){ if(som(v,v.muted)){ quer=true; visto=true; ajusta(); } });
     aoMudar.push(function(){ quer=null; ajusta(); });
     if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visto=es[0].isIntersecting; ajusta(); },{threshold:.5}).observe(v);
     ajusta();
@@ -1194,16 +1213,17 @@ html.parado .hero-foto img,html.parado .giro svg,html.parado .lado-agua{animatio
     });
     pontos.forEach(function(p,i){ p.setAttribute('aria-current', i===atual); });
   }
-  function vai(i){ atual=(i+3)%3; posiciona(); }
+  function vai(i){ var com=!cards[atual].querySelector('video').muted; atual=(i+3)%3; if(com) som(cards[atual].querySelector('video'),true); posiciona(); }
   cards.forEach(function(c,i){
     var v=c.querySelector('video'), barra=c.querySelector('.progresso i');
     v.addEventListener('timeupdate', function(){
       if(String(c.dataset.pos)!=='0') return;
-      var dur=Math.min(v.duration||LIMITE, LIMITE);
+      var dur=v.muted ? Math.min(v.duration||LIMITE, LIMITE) : (v.duration||LIMITE);
       barra.style.width=Math.min(100, v.currentTime/dur*100)+'%';
       if(!parado && v.currentTime>=dur-0.15) vai(atual+1);
     });
     v.addEventListener('ended', function(){ if(!parado) vai(atual+1); });
+    c.querySelector('.audio').addEventListener('click', function(e){ e.stopPropagation(); if(som(v,v.muted)) toca(v); });
     c.addEventListener('click', function(){ if(String(c.dataset.pos)!=='0') vai(i); });
   });
   pontos.forEach(function(p,i){ p.addEventListener('click', function(){ vai(i); }); });
