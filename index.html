@@ -447,10 +447,10 @@ body{background-image:radial-gradient(60vw 60vw at var(--bx,20%) var(--by,10%),r
 
 /* Fotos da galeria se revelam de baixo para cima */
 .galeria figure.surge{opacity:1;transform:none}
-.galeria figure.surge::after{content:"";position:absolute;inset:0;z-index:2;background:var(--verde);transform-origin:50% 0;transition:transform 1s cubic-bezier(.23,1,.32,1) var(--d,0ms);pointer-events:none}
-.galeria figure.surge.on::after{transform:scaleY(0)}
-.galeria figure.surge:not(.on) img{transform:scale(1.18)}
-.galeria figure.surge img{transition:transform 1.4s cubic-bezier(.23,1,.32,1)}
+.galeria figure.surge::after{content:"";position:absolute;inset:0;z-index:2;background:var(--verde);transform-origin:50% 0;pointer-events:none}
+.galeria figure.surge.on::after{transform:scaleY(0);transition:transform 1s cubic-bezier(.23,1,.32,1) var(--d,0ms)}
+.galeria figure.surge:not(.on) img{transform:scale(1.18);transition:none}
+.galeria figure.surge.on img{transition:transform 1.4s cubic-bezier(.23,1,.32,1)}
 .surge{transition:opacity .7s cubic-bezier(.23,1,.32,1),transform .7s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
 .surge:not(.on){transform:translateY(18px)}
 .galeria figure.surge:not(.on){transform:none}
@@ -1351,7 +1351,11 @@ html.parado .hero-foto img,html.parado .giro svg,html.parado .lado-agua{animatio
   // Entrada suave
   var surge=document.querySelectorAll('.surge');
   if('IntersectionObserver' in window){
-    var io2=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io2.unobserve(e.target); } }); },{threshold:.12});
+    var io2=new IntersectionObserver(function(es){ es.forEach(function(e){ 
+      // Fotos dos cortes: a cortina verde se repete toda vez que a foto sai da tela e volta
+      if(e.target.closest('.galeria')){ if(!e.isIntersecting) e.target.classList.remove('on'); else if(e.intersectionRatio>=.12) e.target.classList.add('on'); }
+      else if(e.intersectionRatio>=.12){ e.target.classList.add('on'); io2.unobserve(e.target); }
+    }); },{threshold:[0,.12]});
     surge.forEach(function(el){
     var irmaos=[].filter.call(el.parentNode.children,function(x){return x.classList.contains('surge');});
     var k=irmaos.indexOf(el); if(irmaos.length>1 && k>0) el.style.setProperty('--d', Math.min(k,5)*70+'ms');
